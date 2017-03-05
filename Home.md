@@ -1,0 +1,19 @@
+Welcome to the Benex wiki!
+
+### STＭ32F103VBT6
+
+***
+2017 年春季作業說明
+https://hackmd.io/s/Bk-1zqIte
+
+[ week 1 ] 作業系統設計與實作( Spring 2017 )
+https://www.youtube.com/watch?v=XXiPPUzld84
+
+rtenv+
+http://wiki.csie.ncku.edu.tw/embedded/rtenv
+
+你所不知道的C語言
+http://hackfoldr.org/dykc/https%253A%252F%252Fhackmd.io%252Fs%252FHJpiYaZfl
+
+用十分鐘 向jserv學習作業系統設計
+https://www.slideshare.net/ccckmit/jserv
