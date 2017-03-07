@@ -17,3 +17,6 @@ http://hackfoldr.org/dykc/https%253A%252F%252Fhackmd.io%252Fs%252FHJpiYaZfl
 
 用十分鐘 向jserv學習作業系統設計
 https://www.slideshare.net/ccckmit/jserv
+
+底層的C語言世界
+https://www.gitbook.com/book/ccckmit/lowlevelc/details
