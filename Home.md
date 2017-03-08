@@ -28,3 +28,14 @@ https://www.gitbook.com/book/ccckmit/lowlevelc/details
 The Defi nitive Guide to the ARM Cortex-M3
 http://tinymicros.com/mediawiki/images/7/75/Definitive_Guide_To_The_ARM_Cortex_M3.pdf
 
+作業系統與實作2017
+http://wiki.csie.ncku.edu.tw/sysprog/schedule
+
+嵌入式作業系統設計與實作2016
+http://wiki.csie.ncku.edu.tw/embedded/schedule
+
+第七組 mini-arm-os 20160503
+https://www.youtube.com/watch?v=Pz3oxRIb1eo
+
+高等C語言-GitBook
+https://shengwen1997.gitbooks.io/program_with_c/content/max_js.html
