@@ -9,6 +9,9 @@ https://hackmd.io/s/Bk-1zqIte
 [ week 1 ] 作業系統設計與實作( Spring 2017 )
 https://www.youtube.com/watch?v=XXiPPUzld84
 
+mini ARM OS
+https://github.com/embedded2015/mini-arm-os
+
 rtenv+
 http://wiki.csie.ncku.edu.tw/embedded/rtenv
 
@@ -22,3 +25,6 @@ https://www.slideshare.net/ccckmit/jserv
 https://www.gitbook.com/book/ccckmit/lowlevelc/details
 
 ***
+The Defi nitive Guide to the ARM Cortex-M3
+http://tinymicros.com/mediawiki/images/7/75/Definitive_Guide_To_The_ARM_Cortex_M3.pdf
+
