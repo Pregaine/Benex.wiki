@@ -39,3 +39,15 @@ https://www.youtube.com/watch?v=Pz3oxRIb1eo
 
 高等C語言-GitBook
 https://shengwen1997.gitbooks.io/program_with_c/content/max_js.html
+
+你所不知道的C語言-Youtube
+https://www.youtube.com/channel/UCIm-u7l65hp5jboSJrB7U5w
+
+跟我一起写Makefile:MakeFile介绍
+http://wiki.ubuntu.org.cn/index.php?title=%E8%B7%9F%E6%88%91%E4%B8%80%E8%B5%B7%E5%86%99Makefile:MakeFile%E4%BB%8B%E7%BB%8D&variant=zh-hant
+
+STM32 程式開發：以 GNU Toolchain 為例STM32 程式開發：以 GNU Toolchain 為例
+https://docs.google.com/document/d/1Ygl6cEGPXUffhTJE0K6B8zEtGmIuIdCjlZBkFlijUaE/edit
+
+make file 哪裡找？
+
